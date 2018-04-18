@@ -4,3 +4,6 @@ KANSOテーマの使い方などについては、 <https://kansowp.toiee.jp/> �
 （チーム内の情報共有のために作っています。テーマ開発をしてみたい人に参考になるかもしれません）
 
 
+## テストについて
+
+- [テストデータ](https://github.com/jawordpressorg/theme-test-data-ja)
